@@ -1,24 +1,16 @@
-<<<<<<< HEAD
-# virtualmeter
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
 # ⚡ Volt-Guard AI
 
 Volt-Guard AI is a commercial-grade Smart Home Power Monitoring application built with Flutter. It tracks real-time power consumption and utilizes a custom **Non-Intrusive Load Monitoring (NILM)** engine to deduce exactly which appliances are running in your house using only a single master hardware sensor.
+
+## 📱 App Gallery
+
+<p align="center">
+  <img src="screenshots\home_page.jpeg" width="23%" />
+  <img src="screenshots\livemonitoring.jpeg" width="23%" />
+  <img src="screenshots\budgettracker_page.jpeg" width="23%" />
+  <img src="screenshots\settings_page.jpeg" width="23%" />
+</p>
+
 
 ## 🧠 Core Architecture & AI Engine
 
@@ -53,4 +45,3 @@ Unlike basic smart meters that only show total usage, Volt-Guard AI acts as a di
 1. Clone the repository:
    ```bash
    git clone [https://github.com/yourusername/volt-guard-ai.git](https://github.com/yourusername/volt-guard-ai.git)
->>>>>>> e12c7523d3c803d5eebd41d6ce2900d302e72dbe
