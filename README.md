@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-=======
 
->>>>>>> 67f1fcb3923b33f7e86a5446040ff459a3c1822c
 # ⚡ Volt-Guard AI
 
 Volt-Guard AI is a commercial-grade Smart Home Power Monitoring application built with Flutter. It tracks real-time power consumption and utilizes a custom **Non-Intrusive Load Monitoring (NILM)** engine to deduce exactly which appliances are running in your house using only a single master hardware sensor.
@@ -49,7 +46,4 @@ Unlike basic smart meters that only show total usage, Volt-Guard AI acts as a di
 1. Clone the repository:
    ```bash
    git clone [https://github.com/yourusername/volt-guard-ai.git](https://github.com/yourusername/volt-guard-ai.git)
-<<<<<<< HEAD
-=======
 
->>>>>>> 67f1fcb3923b33f7e86a5446040ff459a3c1822c
